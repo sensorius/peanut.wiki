@@ -1,1 +1,1 @@
-[The Squirrel Cafe](http://www.thesquirrelcafe.com)
+[The Squirrel Cafe](http://www.thesquirrelcafe.com) - predict weather from customer data!
